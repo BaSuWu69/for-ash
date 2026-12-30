@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>For Ash</title>
+<meta name="claude:search" content="A scrolling love-and-friendship story website made as a gift. Two lights meet in a dark 3D flower garden, chat messages and dates tell how two friends met, the flowers spell a name inside a heart, 38,883 specks of light become one bloom, and a page-turning book holds a letter. Purple, pink and red, ending in a sunrise.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;800&family=Kalam:wght@400;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#0d0616;--ink:#fff1ee;--soft:#e9c3d2;--rose:#ff7fa8;--peach:#ffc9a3;--plum:#2a1038}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 18px/1.5 "Baloo 2",system-ui,sans-serif;overflow-x:clip}
+body.flat{background:linear-gradient(#0d0616,#3a1148 45%,#a32c62 82%,#ff9c7c) fixed}
+#c{position:fixed;top:0;left:0;width:100%;height:100vh;height:100lvh;z-index:-1;pointer-events:none}
+h1,h2{font-weight:800;line-height:1.05;margin:0;text-wrap:balance;text-shadow:0 2px 24px #0d0616,0 0 6px #0d0616aa}
+h1{font-size:clamp(52px,15vw,104px)}h2{font-size:clamp(32px,8.6vw,56px)}
+p{margin:12px 0 0;max-width:34ch;text-shadow:0 1px 14px #0d0616,0 0 4px #0d0616}
+.s{min-height:150vh;min-height:150svh;display:flex;flex-direction:column;justify-content:center;padding:0 22px;max-width:1080px;margin:auto}
+.s>div{max-width:480px;position:relative}
+.s>div::before{content:"";position:absolute;inset:-34px -22px;z-index:-1;border-radius:60px;background:#160822b8;filter:blur(26px)}
+.s.bare>div::before,#book>div::before{display:none}
+.s.r>div{align-self:flex-end}
+.s.low{justify-content:flex-end;padding-bottom:9vh;padding-bottom:9svh;min-height:165vh;min-height:165svh}
+time{display:block;color:var(--peach);font-weight:600;margin-bottom:6px;text-shadow:0 1px 10px #0d0616,0 0 4px #0d0616}
+button{font:inherit;color:inherit;border:0;cursor:pointer;touch-action:manipulation}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:20px;background:#fff1ee;color:#8d2358;font-weight:600;height:52px;padding:0 26px;border-radius:26px}
+button:focus-visible{outline:3px solid var(--peach);outline-offset:3px}
+.chat{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:6px;max-width:360px}
+.chat li{justify-self:start;background:#3a1846ee;border-radius:18px 18px 18px 5px;padding:7px 14px;max-width:88%;overflow-wrap:anywhere;opacity:0;transform:translateY(14px) scale(.96);transition:opacity .45s,transform .45s;transition-delay:calc(var(--i)*.16s)}
+.chat li.me{justify-self:end;background:#c93a6d;border-radius:18px 18px 5px 18px}
+.chat b{display:block;font-size:14px;line-height:1.2;color:var(--peach);font-weight:600}
+.on .chat li{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<canvas id="c" aria-hidden="true"></canvas>
+<main>
+
+<section class="s bare" data-t="0" data-song="garden" style="min-height:100vh;min-height:100svh;justify-content:flex-end;padding-bottom:9vh;padding-bottom:9svh"><div>
+<h1>For Ash</h1><p>You asked me for one paragraph. I got a little carried away.</p>
+<p style="color:var(--soft)">The two lights are us.</p>
+<button class="cta" id="start"><svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 1l12 7-12 7z"/></svg>Play our story, with songs</button><p style="font-size:16px;color:var(--soft)">Or scroll at your own speed.</p></div></section>
+
+<section class="s low" data-t=".085" data-song="blank"><div>
+<time>26 February 2025</time><h2>Two hellos</h2>
+<p>You messaged me out of nowhere. Your name just said “Ash”.</p>
+<ul class="chat"><li><b>Ash</b>👋</li><li class="me">👋</li><li class="me">Konwale ash ho bhai 💀</li><li class="me">Ya Pokemon wale ho 😂</li><li><b>Ash</b>Pokémon 😁</li></ul></div></section>
+
+<section class="s low r" data-t=".155" data-song="blank"><div>
+<time>That same night, 10:49 PM</time><h2>One small question</h2>
+<ul class="chat"><li><b>Ash</b>Genshin pe friend add karoge ?</li><li class="me">uid</li><li class="me">sent</li><li><b>Ash</b>😊</li></ul>
+<p>I pressed one button. Everything after this grew from there.</p></div></section>
+
+<section class="s low" data-t=".215" data-song="blank"><div>
+<time>24 March 2025</time><h2>I guessed your name</h2>
+<p>I had deleted Discord, so we were talking on Pinterest. Yes, Pinterest. Who even talks there? We did.</p>
+<p>I took one guess at your real name, and I was right. But you’ll always be Ash to me.</p></div></section>
+
+<section class="s low" data-t=".262" data-song="quiet" data-q="1"><div>
+<p style="font-size:22px;max-width:26ch">The year before we met, I lost my father.</p>
+<p style="font-size:22px;max-width:26ch">Then you came. And whenever it got hard, you were there.</p>
+<p style="font-size:22px;max-width:26ch">Neither of us knew we needed each other this much.</p></div></section>
+
+<style>.wave{display:flex;align-items:center;gap:4px;height:74px;margin-top:18px}.wave i{flex:0 1 6px;border-radius:3px;background:linear-gradient(var(--peach),var(--rose));height:calc(var(--h)*1%);animation:v 1.3s calc(var(--h)*-23ms) infinite alternate ease-in-out}@keyframes v{to{transform:scaleY(.6)}}</style>
+<section class="s low r" data-t=".305" data-song="cruel"><div>
+<time>17 July 2025</time><h2>I heard your voice</h2>
+<div class="wave" id="wave" aria-hidden="true"></div>
+<p>For the first time. It was the sweetest voice I have ever heard, and I’ve been a little useless since then.</p></div></section>
+
+<section class="s low" data-t=".345" data-song="cruel"><div>
+<time>5 August 2025, 7:46 AM</time><h2>My favourite person</h2>
+<ul class="chat"><li class="me">Good Morning My Favourite Person 😝❤️🧿</li><li><b>Ash</b>Good mornin 🎀🎀🎀</li></ul></div></section>
+
+<section class="s low" data-t=".40" data-song="cruel"><div>
+<time>26 August 2025</time><h2>Roses bigger than your face</h2>
+<ul class="chat"><li><b>Ash</b>Aabe vaha rose garden mai mere face se bade roses the 😭</li><li class="me">Tera favourite flower konsa h</li><li><b>Ash</b>Well mujhe nhi pata 😭</li><li class="me">Actually infact merko bhi nhi pata mera favourite flower</li></ul></div></section>
+
+<section class="s low" data-t=".50" data-song="garden"><div>
+<h2>Now look from above</h2>
+<p>August and September. Almost 10,000 messages in two months. All that time, this is what we were planting.</p></div></section>
+
+<section class="s low" data-t=".595" data-song="december"><div>
+<time>30 October 2025</time>
+<ul class="chat" style="margin-top:0"><li class="me">If you could relive one day from our friendship, which one would it be?</li><li><b>Ash</b>Let me remind you</li><li><b>Ash</b>Iss question ke liye</li><li><b>Ash</b>Meri memory kamjor hai</li></ul>
+<p>No problem. I kept them for you. There are 38,883 specks of light here, one for every message we’ve sent.</p></div></section>
+
+<section class="s low" data-t=".70" data-song="december"><div>
+<time>1 January 2026, 12:31 AM</time><h2>Our glamorous new year</h2>
+<ul class="chat"><li><b>Ash</b>Mai assignment likh rhi hu</li><li class="me">😭😭😭</li><li class="me">Chl happy happy hoja assignment hote rhenge</li></ul></div></section>
+
+<section class="s low" data-t=".75" data-song="december"><div>
+<time>14 February 2026, 12:00 AM</time><h2>Your day, exactly at midnight</h2>
+<ul class="chat"><li class="me">Happy Birthday to the bestest vyakti I have ever met</li><li class="me">And am so glad that I found you</li></ul>
+<p>I still am.</p></div></section>
+
+<section class="s low" data-t=".79" data-song="anti"><div>
+<time>May 2026</time><h2>The mango incident</h2>
+<ul class="chat"><li><b>Ash</b>Mereko kaha gaya ki itne mango kha khake mere gaal gubgubit (chubby cheeks) ho gaye hai 🥀</li><li class="me">Ek to ye ladki itni cute, upar se aur cute hote jaari</li><li class="me">Good morning miss chubby cheeks 😝</li></ul></div></section>
+
+<section class="s low" data-t=".83" data-song="anti"><div>
+<time>12 September 2026</time><h2>No reason</h2>
+<ul class="chat"><li class="me">I was missing you</li><li><b>Ash</b>Accha. Kyu kya hua</li><li class="me">Jus aise hi</li><li class="me">do i need a reason to miss you</li><li><b>Ash</b>Ohooo 🤧</li></ul>
+<p>Very romantic reply, thank you.</p></div></section>
+
+<section class="s low" data-t=".872" data-song="garden"><div>
+<h2>We never found our favourite flower</h2>
+<p>So I made one. It doesn’t have a name, and it doesn’t grow anywhere else. This one is ours.</p></div></section>
+
+
+<section class="s low" data-t=".955" data-song="garden"><div><h2>Now look inside it</h2><p>There’s something waiting down there.</p></div></section>
+
+<section class="s low" data-t="1.03" data-song="garden"><div><h2>2027</h2><p>A new field, and it already knows your name. This time the two lights start together.</p></div></section>
+
+<style>#end{min-height:170vh;min-height:170svh}</style>
+<section class="s low" id="end" data-t="1.215" data-song="love"><div><h1 style="font-size:clamp(44px,12.5vw,88px)">Good morning, Ash</h1><p>We’ve said it in about 685 messages. I’d like to keep going.</p><p>One last thing. You asked me for something.</p></div></section>
+<style>
+#book{min-height:120vh;min-height:120svh;align-items:center;padding-top:10vh;padding-bottom:10vh}
+#book>div{width:100%;max-width:none;display:grid;justify-items:center}
+#book h2{text-align:center}#book .cta{margin-top:26px}
+.bk{position:relative;--w:min(84vw,400px,62vh);width:var(--w);height:calc(var(--w)*1.383);margin:24px 0 14px;perspective:1700px;touch-action:pan-y;user-select:none;-webkit-user-select:none;filter:drop-shadow(0 24px 40px #0009)}
+.bk::before{content:"";position:absolute;inset:3px -7px -6px 0;border-radius:4px 14px 14px 4px;background:#7a1f4a}
+.pg{position:absolute;inset:0;transform-origin:0 50%;transition:transform .85s cubic-bezier(.45,.05,.3,1),visibility 0s .85s;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:3px 12px 12px 3px;background:linear-gradient(90deg,#d9b9a5,#fff3e6 7%,#fff6ec);color:#4a1d3a;font:400 16px/1.5 Kalam,"Comic Sans MS",cursive;font-size:calc(var(--w)*.0565);padding:calc(var(--w)*0.0900) calc(var(--w)*0.0800) calc(var(--w)*0.0800) calc(var(--w)*0.1000);display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.pg p{margin:0 0 calc(var(--w)*0.0340);max-width:none;text-shadow:none}
+.pg p:last-of-type{margin-bottom:0}
+.pg svg{position:absolute;width:calc(var(--w)*0.2700);right:calc(var(--w)*-0.0400);bottom:calc(var(--w)*-0.0400);opacity:.55;transform:rotate(var(--a,14deg))}
+.pg.go{transform:rotateY(-178deg)}
+.pg.hid{visibility:hidden}
+.pg:not(.hid){transition-delay:0s}
+.pg.cov{background:radial-gradient(circle at 50% 38%,#d8487f,#8d2358 75%);color:#ffe9dc;align-items:center;text-align:center;font-family:"Baloo 2",sans-serif;box-shadow:inset 0 0 0 calc(var(--w)*0.0240) #8d2358,inset 0 0 0 calc(var(--w)*0.0290) #ffc9a3}
+.pg.cov svg{position:static;width:calc(var(--w)*0.4400);opacity:1;transform:none}
+.pg.cov strong{font-size:calc(var(--w)*0.1700);line-height:1;font-weight:800;margin-top:calc(var(--w)*0.0500)}
+.big{font-size:calc(var(--w)*0.0820);line-height:1.3;font-weight:700}
+.nav{background:#1c0a28e0;border-radius:34px;padding:7px;display:flex;align-items:center;gap:14px}
+.nav button{width:52px;height:52px;border-radius:50%;background:#3a1846;font-size:22px;line-height:1}
+.nav button:disabled{color:#fff1ee55;cursor:default}
+.nav span{min-width:9ch;text-align:center;color:var(--ink)}
+</style>
+<section class="s" id="book" data-t="1.23" data-song="love"><div>
+<h2>And here is your paragraph</h2>
+<div class="bk" id="bk" role="group" aria-label="A book. Swipe or use the buttons to turn pages.">
+<article class="pg cov"><svg viewBox="-50 -50 100 100"><use href="#fl"/></svg><strong>Ash</strong><p style="margin-top:calc(var(--w)*0.0200)">2025, 2026 and counting</p></article>
+<article class="pg"><p class="big">You asked me to write a paragraph.</p><p>I’m an engineering student, so I made a website. Sorry.</p><p>You also told me your memory is kamjor. So this book will remember everything for you.</p><svg viewBox="-50 -50 100 100"><use href="#fl"/></svg></article>
+<article class="pg"><p>So, Ash. You messaged me randomly one day and I had no idea who you were.</p><p>Your username was Ash, so just for fun I asked, Pokémon wale ho? And you laughed.</p><p>That’s it. That’s how we started. One stupid joke, and here I am writing you a book.</p></article>
+<article class="pg"><p>You asked me to add you in Genshin. Then came the server, the laughing, all of it.</p><p>Then I deleted Discord for some reasons, and we simply moved to Pinterest like two mad people.</p><p>That’s where I guessed your name. I’m still proud of that one.</p><svg viewBox="-50 -50 100 100" style="--a:60deg"><use href="#fl"/></svg></article>
+<article class="pg"><p>I lost Papa in 2024, the year before I met you.</p><p>Then you came. And in my hard times, every time, you were there.</p><p>I don’t think we ever knew how much we needed each other. I’m writing it here so that it’s written somewhere: thank you for staying next to me.</p></article>
+<article class="pg"><p>On 17 July I heard your voice for the first time. Sweetest voice I have ever listened to. No competition.</p><p>I even learnt a bit of Marathi because of you. So, in your language:</p><p class="big" lang="mr">तू आहेस म्हणून सगळं छान आहे.</p><svg viewBox="-50 -50 100 100" style="--a:-20deg"><use href="#fl"/></svg></article>
+<article class="pg"><p>We gossip. We tease each other. We sit and judge people together, very professionally.</p><p>We play Genshin, take our pictures in the game and laugh at nothing.</p><p>And every day we say good morning. Even when it is 2 in the afternoon.</p></article>
+<article class="pg"><p>Some days there is a big gap. Nobody gets angry. Nobody says “you’re ignoring me”.</p><p>We both know everyone needs their own space, and it’s okay.</p><p>I think that is what makes us so strong.</p><svg viewBox="-50 -50 100 100" style="--a:35deg"><use href="#fl"/></svg></article>
+<article class="pg"><p class="big">Two souls who never knew they needed each other, and still found each other.</p><p>I will always be by your side.</p><p>Thank you for waving first.</p><p class="big" style="text-align:right">Basu</p><p style="text-align:right">(basundi, on birthdays)</p></article>
+<article class="pg"><p class="big" style="font-size:calc(var(--w)*0.1500);text-align:center">2027</p><p style="text-align:center">This page is empty on purpose.<br>We’ll fill it together.</p><svg viewBox="-50 -50 100 100"><use href="#fl"/></svg></article>
+</div>
+<div class="nav"><button id="prev" aria-label="Previous page">←</button><span id="num" aria-live="polite">Cover</span><button id="next" aria-label="Next page">→</button></div>
+<div id="slot"></div><button id="again" class="cta">Watch it again</button></div></section>
+</main>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="fl"></g></defs></svg>
+<style>#top{position:fixed;right:12px;top:12px;display:flex;gap:8px;z-index:5}#top button{display:flex;align-items:center;gap:8px;height:46px;padding:0 15px;border-radius:23px;background:#3a1846e6;font-size:16px;font-weight:600}#top svg{flex:none;color:var(--peach)}#top{transition:opacity .3s,visibility .3s}#top.off{opacity:0;visibility:hidden}#play{visibility:hidden}#play.see{visibility:visible}</style>
+<style>
+#top #note{width:46px;padding:0;justify-content:center}#note[aria-expanded=true]{outline:2px solid var(--peach)}
+#tv{position:fixed;right:12px;top:66px;width:204px;height:204px;padding:2px;border-radius:14px;background:#3a1846;z-index:4;overflow:hidden;transition:opacity .6s,transform .6s,visibility .6s}
+#tv iframe,#tv>div{width:200px;height:200px;border:0;border-radius:12px;display:block}
+#tv.fold{opacity:0;visibility:hidden;transform:translateY(-14px) scale(.9)}
+#tv.dock{position:absolute;right:auto;left:50%;margin-left:-102px}
+#slot.need{height:204px;margin-top:22px}
+#mix{position:fixed;right:12px;top:66px;width:min(290px,calc(100vw - 24px));padding:16px;border-radius:20px;background:#2a1038f7;z-index:6;box-shadow:0 14px 40px #000a}
+#mix[hidden]{display:none}#mix p{margin:0;text-shadow:none;max-width:none}#mix strong{display:block;font-weight:600;line-height:1.3}
+#mix label{display:flex;align-items:center;gap:10px;margin:8px 0}#vol{flex:1;height:44px;accent-color:var(--rose)}
+#mix button{width:100%;height:46px;border-radius:23px;background:#fff1ee;color:#8d2358;font-weight:600}
+#mix .file{justify-content:center;height:46px;margin:10px 0 0;border:1.5px solid #ffc9a388;border-radius:23px;cursor:pointer;position:relative}#mix .file:focus-within{outline:3px solid var(--peach)}#file{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}#mix #mine{font-size:14px;color:var(--soft);margin-top:8px}
+#say{font-size:15px;color:var(--soft);margin-top:10px!important}#say:empty{display:none}
+</style>
+<div id="tv" class="fold"><div id="yt"></div></div>
+<div id="mix" hidden><p style="font-size:15px;color:var(--soft)">Now playing</p><strong id="now">Nothing yet</strong>
+<label>Less<input id="vol" type="range" min="0" max="100" value="55" aria-label="Volume">More</label>
+<button id="onoff">Turn music on</button><p id="say"></p>
+<label class="file" id="pick">Use my own song file<input id="file" type="file" accept="audio/*,.mp3"></label><p id="mine" hidden></p></div>
+<div id="top"><button id="note" aria-label="Songs and volume" aria-expanded="false" aria-controls="mix"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M9 4l11-2v13.500a3.200 3.200 0 1 1-2-3V6.400L11 7.700V18.500a3.200 3.200 0 1 1-2-3z"/></svg></button><button id="play"></button>
+<button id="jump"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18H5zM8.5 14h7M8.5 17.5h4"/><path d="M12 11C9 9 8.6 7.9 9.2 6.9c.7-1 2.2-.8 2.8.3.6-1.1 2.1-1.300 2.8-.3.6 1 .2 2.100-2.800 4.100z" fill="currentColor" stroke="none"/></svg>Paragraph</button></div>
+
+<script>
+{ // words, chat bubbles and the book: these work even if the 3D garden can't run
+const $=i=>document.getElementById(i);
+$('fl').innerHTML=[...Array(9)].map((_,i)=>`<path transform="rotate(${i*40})" d="M0,-7C-10,-20 -7,-38 0,-46C7,-38 10,-20 0,-7Z" fill="${i%2?'#ff9dbb':'#c56be0'}" stroke="#ffe3d3" stroke-width="1.2"/>`).join('')+[...Array(9)].map((_,i)=>`<g transform="rotate(${i*40+20})"><path d="M0,0V-20" stroke="#ffe3d3"/><circle cy="-21" r="2.4" fill="#ffc466"/></g>`).join('')+'<circle r="5" fill="#7a1f4a"/>';
+$('wave').innerHTML=[...Array(30)].map((_,i)=>`<i style="--h:${Math.round(22+70*Math.abs(Math.sin(i*1.9)*Math.cos(i*.37+.4)))}"></i>`).join('');
+document.querySelectorAll('.chat').forEach(u=>[...u.children].forEach((l,i)=>l.style.setProperty('--i',i)));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.parentElement.classList.add('on')}),{threshold:.25});
+document.querySelectorAll('.chat').forEach(u=>io.observe(u));
+
+const pg=[...document.querySelectorAll('.pg')],N=pg.length;let at=0;
+function show(){pg.forEach((p,i)=>{p.style.zIndex=N-i;p.classList.toggle('go',i<at);p.classList.toggle('hid',i<at||i>at+1);p.toggleAttribute('inert',i!==at);p.setAttribute('aria-hidden',i!==at)});
+ $('prev').disabled=at===0;$('next').disabled=at===N-1;$('num').textContent=at?`${at} of ${N-1}`:'Cover'}
+const turn=d=>{at=Math.max(0,Math.min(N-1,at+d));show()};
+$('prev').onclick=()=>turn(-1);$('next').onclick=()=>turn(1);show();
+let x0=null;const bk=$('bk');
+bk.onpointerdown=e=>{x0=e.clientX};
+bk.onpointerup=e=>{if(x0===null)return;const d=e.clientX-x0,b=bk.getBoundingClientRect();x0=null;
+ if(Math.abs(d)>30)turn(d<0?1:-1);else if(Math.abs(d)<8)turn(e.clientX>b.left+b.width*.35?1:-1)};
+bk.onpointercancel=()=>{x0=null};
+addEventListener('keydown',e=>{const b=bk.getBoundingClientRect();if(b.top>innerHeight||b.bottom<0)return;if(e.key==='ArrowRight')turn(1);if(e.key==='ArrowLeft')turn(-1)});
+$('jump').onclick=()=>{stop();$('book').scrollIntoView({behavior:'instant',block:'start'});scrollTo({top:stopY($('book'),1),behavior:'instant'});at=0;show();setTimeout(()=>turn(1),900)};
+/* Play our story: glide to each chapter, wait long enough to read it, then open the book */
+const secs=[...document.querySelectorAll('[data-t]')],quick=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const stopY=window.stopY=(s,i)=>{const H=innerHeight,k=(s.id==='book'?$('bk'):s.firstElementChild).getBoundingClientRect(),y=i===0?0:s.classList.contains('low')?k.bottom+scrollY-H*.93:k.top+scrollY+k.height/2-H*(s.id==='book'?.5:.55);
+ return Math.max(0,Math.min(y,document.documentElement.scrollHeight-H))};
+let run=0,lock=null;
+const face=()=>{$('play').innerHTML=run?'<svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2 1h4v14H2zM10 1h4v14h-4z"/></svg>Pause':'<svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 1l12 7-12 7z"/></svg>Play'};face();
+function stop(){if(!run)return;run=0;face();lock?.release?.().catch(()=>{});lock=null}
+const wait=(ms,id)=>new Promise(r=>setTimeout(()=>r(run===id),ms));
+const glide=(to,ms,id)=>new Promise(r=>{const from=scrollY,t0=performance.now();(function f(n){if(run!==id)return r(false);const k=ms?Math.min(1,Math.max(0,(n-t0)/ms)):1,e=k<.5?2*k*k:1-(2-2*k)**2/2;scrollTo({top:from+(to-from)*e,behavior:'instant'});k<1?requestAnimationFrame(f):r(true)})(t0)});
+async function play(top){const id=run=Date.now();face();at=0;show();try{lock=await navigator.wakeLock?.request('screen')}catch{}
+ if(run!==id)return;if(top)scrollTo({top:0,behavior:'instant'});
+ for(let i=0;i<secs.length;i++){const s=secs[i],y=stopY(s,i);if(y<scrollY-8)continue;
+  if(i&&!await glide(y,quick?0:s.dataset.t==='.955'?4600:3500,id))return;
+  if(s.id==='book'){if(await wait(1300,id)){turn(1);stop()}return}
+  const words=s.innerText.split(/\s+/).length;if(!await wait(i?Math.min(6800,1300+words*145):1800,id))return}
+ stop()}
+$('start').onclick=$('again').onclick=()=>{window.music?.(true);play(true)};
+$('play').onclick=()=>run?stop():play(scrollY>stopY($('book'),1)-40);
+for(const e of['wheel','touchmove'])addEventListener(e,stop,{passive:true});
+addEventListener('keydown',e=>{if(['ArrowDown','ArrowUp','PageDown','PageUp','Home','End','Escape'].includes(e.key))stop()});
+const seen=()=>{$('play').classList.toggle('see',!!run||scrollY>innerHeight*.4);$('top').classList.toggle('off',$('bk').getBoundingClientRect().top<innerHeight*.5)};addEventListener('scroll',seen,{passive:true});seen();
+}
+</script>
+<script>
+{ // music: Taylor Swift through YouTube's own player, and soft original music in between
+const $=i=>document.getElementById(i);
+// [name, YouTube id, second to start from] - change the last number to move a song's starting point
+const SONGS={blank:['Blank Space','e-ORhEE9VVg',28],cruel:['Cruel Summer','ic8j13piAhQ',28],december:['Back To December','QUwxKWT6m7U',48],anti:['Anti-Hero','b1kbLwvqugk',42],love:['Love Story (Taylor’s Version)','aXzVF3XeS8M',44]};
+const secs=[...document.querySelectorAll('[data-song]')],at={};
+let on=false,vol=55,yt=null,ready=false,dead=false,cur='',want='',job=0,level=0,since=0;
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+
+/* original garden music, made live in the browser */
+let ac,bus,beat=0,timer;
+const CH=[[146.8,220,277.2,329.6],[123.5,185,220,293.7],[98,196,246.9,370],[110,220,246.9,329.6]],SC=[587.3,659.3,740,880,987.8,1174.7];
+function note(f,t,len,g,type){const o=ac.createOscillator(),a=ac.createGain();o.type=type;o.frequency.value=f;a.gain.setValueAtTime(0,t);a.gain.linearRampToValueAtTime(g,t+(len>2?1.4:.008));a.gain.exponentialRampToValueAtTime(.0004,t+len);o.connect(a).connect(bus);o.start(t);o.stop(t+len+.05)}
+function wake(){if(ac){ac.resume();return}const A=window.AudioContext||window.webkitAudioContext;if(!A)return;ac=new A();bus=ac.createGain();bus.gain.value=0;
+ const v=ac.createConvolver(),n=ac.sampleRate*3,b=ac.createBuffer(2,n,ac.sampleRate);for(let c=0;c<2;c++){const d=b.getChannelData(c);for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*(1-i/n)**3}
+ v.buffer=b;const w=ac.createGain();w.gain.value=.35;bus.connect(ac.destination);bus.connect(v).connect(w).connect(ac.destination);
+ let next=ac.currentTime+.1;timer=setInterval(()=>{if(document.hidden)return;if(next<ac.currentTime)next=ac.currentTime+.1;while(next<ac.currentTime+.5){const s=beat%8,c=CH[(beat>>3)%4];
+  if(!s)c.forEach((f,i)=>note(f,next,5.4,i?.045:.08,'sine'));
+  if(s%2===0||Math.random()<.3)note(SC[(beat*5+(beat>>3)*2+(Math.random()<.3?1:0))%6],next,1.9,.05,'triangle');beat++;next+=.56}},120)}
+const garden=(g,s=2.4)=>{if(!ac)return;const t=ac.currentTime;bus.gain.cancelScheduledValues(t);bus.gain.setValueAtTime(bus.gain.value,t);bus.gain.linearRampToValueAtTime(g*vol/55,t+s)};
+
+/* Her concert mix, played from a file on this device. It is never uploaded. [song start, song end, where to come in] in seconds */
+const MIX={cruel:[1,180,1],blank:[180,428,208],love:[428,646,428],december:[646,934,680],anti:[934,1140,962]};
+let own=null;
+const box=(mode,f)=>new Promise((ok,no)=>{const q=indexedDB.open('songs',1);q.onupgradeneeded=()=>q.result.createObjectStore('s');q.onerror=no;q.onsuccess=()=>{const s=q.result.transaction('s',mode).objectStore('s'),x=f?s.put(f,'mix'):s.get('mix');x.onsuccess=()=>ok(x.result);x.onerror=no}});
+function setOwn(f){if(own)own.els.forEach(e=>e.pause());const url=URL.createObjectURL(f);own={els:[new Audio(url),new Audio(url)],g:null,i:0,key:''};own.els.forEach(e=>{e.preload='auto';e.onerror=()=>{own=null;$('mine').hidden=false;$('mine').textContent='That file didn’t play. Try an MP3.';cur='';if(on){load();change()}}});
+ $('pick').firstChild.data='Change song file';$('mine').hidden=false;$('mine').textContent='Playing from this device only. Nothing is uploaded.'}
+function wire(){if(own&&!own.g&&ac){own.out=ac.createGain();own.out.gain.value=vol/100;own.out.connect(ac.destination);own.g=own.els.map(e=>{const g=ac.createGain();g.gain.value=0;ac.createMediaElementSource(e).connect(g).connect(own.out);return g})}}
+const ramp=(g,v,s)=>{const t=ac.currentTime;g.gain.cancelScheduledValues(t);g.gain.setValueAtTime(g.gain.value,t);g.gain.linearRampToValueAtTime(v,t+s)};
+function ownTo(k){wire();if(k===own.key)return;const a=own.i,old=own.els[a],was=own.key;if(MIX[was]&&!old.paused)at['m'+was]=old.currentTime;own.key=k;
+ ramp(own.g[a],0,2.6);const n=job;setTimeout(()=>{if(own&&own.i!==a||!MIX[own?.key])old.pause()},2700);
+ if(!MIX[k]){garden(k==='quiet'?.10:.5);$('now').textContent=k==='quiet'?'A quiet moment':'Garden music';return}
+ garden(0,1.6);const b=own.i=1-a,e=own.els[b];e.currentTime=at['m'+k]||MIX[k][2];e.play().catch(()=>{$('say').textContent='Tap “Turn music off”, then on again, to start the song.'});ramp(own.g[b],1,3.2);$('now').textContent=SONGS[k][0].replace(/ \(.*/,'')+', Taylor Swift'}
+setInterval(()=>{if(!own||!on||!MIX[own.key])return;const e=own.els[own.i],[s,n]=MIX[own.key];if(e.ended||e.currentTime>n-1.5){e.currentTime=s;e.play().catch(()=>{})}},400);
+$('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;if(ready){level=0;yt.pauseVideo()}$('tv').classList.add('fold');setOwn(f);$('say').textContent='';wake();cur='';music(true);try{await box('readwrite',f)}catch{}};
+box('readonly').then(f=>{if(f&&!own)setOwn(f)}).catch(()=>{});
+
+/* YouTube */
+function load(){if(yt||dead)return;yt='loading';window.onYouTubeIframeAPIReady=()=>{yt=new YT.Player('yt',{width:200,height:200,playerVars:{playsinline:1,rel:0,controls:1},events:{
+  onReady:()=>{ready=true;if(on){cur='';change()}},onStateChange:e=>{if(e.data===0&&on&&SONGS[cur]){yt.seekTo(SONGS[cur][2]);yt.playVideo()}if(e.data===1)$('say').textContent=''},onError:()=>{at[cur]='bad';cur='';change()}}})};
+ const s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';s.onerror=()=>{dead=true;yt=null;if(on){cur='';change()}};document.head.append(s)}
+async function fade(to,ms,id){const a=level,n=Math.round(ms/90);for(let i=1;i<=n;i++){if(id!==job)return false;level=a+(to-a)*i/n;yt.setVolume?.(level*vol);await sleep(90)}return id===job}
+const place=()=>{const book=want==='love'&&$('bk').getBoundingClientRect().top<innerHeight*.6,tv=$('tv'),use=book&&!tv.classList.contains('fold');tv.classList.toggle('dock',use);$('slot').classList.toggle('need',ready&&!dead);tv.style.top=use?$('slot').getBoundingClientRect().top+scrollY+'px':''};
+async function change(){if(own){const i=secs.findIndex(s=>window.stopY(s,1)>scrollY+innerHeight*.35),n=i<0?secs.length:i;cur=want;job++;ownTo(want==='garden'&&n>1?(n<12?'cruel':'love'):want);return}const id=++job,k=want,song=SONGS[k],real=song&&ready&&at[k]!=='bad';if(k===cur)return;
+ const old=cur;cur=k;
+ if(ready&&SONGS[old]&&at[old]!=='bad'||level>.02){if(!await fade(0,1700,id))return;at[old]=yt.getCurrentTime?.();yt.pauseVideo()}
+ if(real){garden(0,1.5);$('tv').classList.remove('fold');place();yt.setVolume(0);yt.loadVideoById({videoId:song[1],startSeconds:at[k]||song[2]});$('now').textContent=song[0]+', Taylor Swift';
+  setTimeout(()=>{if(id===job&&on&&yt.getPlayerState?.()!==1&&yt.getPlayerState?.()!==3)$('say').textContent='Tap the little video once to start the song.'},3500);await fade(1,2600,id)}
+ else{$('tv').classList.add('fold');place();garden(k==='quiet'?.10:.5);$('now').textContent=k==='quiet'?'A quiet moment':'Garden music';
+  if(dead&&song)$('say').textContent=`${song[0]} belongs here. YouTube can’t load on this page, so the garden is playing instead. You can add your own song file below.`;else $('say').textContent=''}}
+function look(){let k=secs[0].dataset.song;const y=scrollY+innerHeight*.35;secs.forEach((s,i)=>{if(i===0||window.stopY(s,i)<y)k=s.dataset.song});
+ if(k!==want){want=k;since=performance.now()}if(on&&want!==cur&&performance.now()-since>700)change();place()}
+setInterval(look,300);addEventListener('scroll',place,{passive:true});
+window.music=x=>{on=x;$('onoff').textContent=x?'Turn music off':'Turn music on';if(x){wake();if(!own)load();cur='';look()}else{job++;cur='';garden(0,.6);if(own?.g){if(MIX[own.key])at['m'+own.key]=own.els[own.i].currentTime;own.key='';own.g.forEach(g=>ramp(g,0,.6));setTimeout(()=>{if(!on)own?.els.forEach(e=>e.pause())},700)}$('now').textContent='Music is off';$('say').textContent='';if(ready){level=0;yt.pauseVideo()}$('tv').classList.add('fold');place()}};
+$('note').onclick=()=>{const m=$('mix');m.hidden=!m.hidden;$('note').setAttribute('aria-expanded',!m.hidden);if(!m.hidden&&!on&&!window.heard){window.heard=1;music(true)}};
+$('onoff').onclick=()=>music(!on);
+$('vol').oninput=e=>{vol=+e.target.value;if(own?.g){own.out.gain.value=vol/100;if(!MIX[own.key]&&on)garden(own.key==='quiet'?.10:.5,.15);return}if(ready)yt.setVolume(level*vol);if(!SONGS[cur]||dead||!ready||at[cur]==='bad')garden(cur==='quiet'?.10:.5,.15)};
+document.addEventListener('pointerdown',e=>{if(!$('mix').hidden&&!e.target.closest('#mix,#note')){$('mix').hidden=true;$('note').setAttribute('aria-expanded',false)}});
+document.addEventListener('visibilitychange',()=>{if(!on)return;if(document.hidden){ac?.suspend();own?.els.forEach(e=>e.pause());if(ready)yt.pauseVideo()}else{ac?.resume();if(own){if(MIX[own.key])own.els[own.i].play().catch(()=>{});return}if(ready&&SONGS[cur])yt.playVideo()}});
+}
+</script>
+<script>
+{ // the garden
+const $=i=>document.getElementById(i), cv=$('c');
+const S=24, D=6; // each new world is 24 times smaller, just below the last one
+const pal={a:[1,.30,.52],b:[.93,.10,.34],e:[.72,.12,.62],s:[1,.93,.84],g:[.30,.12,.52],h1:[.42,.06,.72],h2:[1,.30,.52],rim:[1,.80,.72],st:[1,.66,.28]};
+const gl=cv.getContext('webgl2',{antialias:false,alpha:false,powerPreference:'high-performance'});
+if(!gl){document.body.classList.add('flat');cv.style.display='none';throw new Error('no webgl2')} // the words still read fine without the garden
+const small=Math.min(innerWidth,innerHeight)<600;
+
+/* ---------- shaders ---------- */
+const HEAD=`#version 300 es
+precision highp float;
+uniform vec3 C,R,U,F; uniform vec2 P; uniform float T,front,burst,open_,seen,fade,mir,sh,hush,dawn,veil;
+vec4 proj(vec3 p){vec3 d=p-C;float z=dot(d,F);return vec4(dot(d,R)*P.x,dot(d,U)*P.y+sh*z,(z*500.06-60.)/499.94,z);}
+float h1(float n){return fract(sin(n)*43758.5453);}
+float h2(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float ns(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h2(i),h2(i+vec2(1,0)),f.x),mix(h2(i+vec2(0,1)),h2(i+1.),f.x),f.y);}
+// one petal: a strip that bends along a circular arc. q=(angle,length,start elevation,curl)
+vec3 petal(vec2 uv,vec4 q,float w,float r0,float op){
+ float v=max(uv.y,.0005),e=mix(1.5,q.z,op),c=q.w*mix(.25,1.,op)+.001,a=e-c*v;
+ float x=r0+q.y*(sin(e)-sin(a))/c,y=q.y*(cos(a)-cos(e))/c;
+ float wd=w*pow(sin(3.1416*pow(v,.62)),.75)*(1.-.25*v);
+ float cup=uv.x*uv.x*wd*.55; x-=cup*sin(a);y+=cup*cos(a);
+ float s=uv.x*wd, ca=cos(q.x),sa=sin(q.x);
+ return vec3(ca*x-sa*s,y,sa*x+ca*s);}
+`;
+const prog=(v,f)=>{const p=gl.createProgram();
+ for(const [t,s] of [[gl.VERTEX_SHADER,HEAD+v],[gl.FRAGMENT_SHADER,HEAD+f]]){const o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);
+  if(!gl.getShaderParameter(o,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(o));gl.attachShader(p,o)}
+ gl.linkProgram(p);if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(p));
+ const u={};for(let i=0,n=gl.getProgramParameter(p,gl.ACTIVE_UNIFORMS);i<n;i++){const a=gl.getActiveUniform(p,i).name;u[a]=gl.getUniformLocation(p,a)}
+ return{p,u}};
+
+// field + tunnel flowers (thousands of copies of one mesh)
+const pField=prog(`layout(location=0)in vec4 m;layout(location=1)in vec4 a;layout(location=2)in vec4 n;layout(location=3)in vec4 k;
+out vec3 col;out vec2 uv;flat out float kd;
+void main(){float rnd=h1(a.x*7.3+a.z*3.1+a.y);float d=length(a.xz);kd=m.w;uv=m.xy;
+ float tun=step(1.5,k.w);
+ float ig=mix(smoothstep(0.,2.2,front-d+rnd*1.2),1.,tun);
+ float gone=mix(smoothstep(0.,.10,burst-d*.011-rnd*.08),1.-seen,tun);
+ float sc=a.w*(1.-gone)*mix(.62,1.,ig);if(k.w>.5&&k.w<1.5)sc*=mix(1.,mix(step(.80,rnd),1.,ig),veil);
+ vec3 p;
+ if(m.w>1.5)p=vec3(m.x*.025,-m.y*a.y/a.w,m.y*(1.-m.y)*.2);
+ else if(m.w>.5)p=petal(m.xy,vec4(m.z,1.25,1.25,.9),.022,.03,mix(.1,1.,ig));
+ else p=petal(m.xy,vec4(m.z,1.,.75+.25*h1(m.z+rnd),1.9),.24,.05,mix(.12,1.,ig));
+ vec3 y=normalize(n.xyz+(1.-tun)*vec3(sin(T*1.1+a.x*.5+a.z*.3),0,cos(T*.9+a.z*.5))*.10);
+ vec3 x=normalize(cross(y,abs(y.y)<.9?vec3(0,1,0):vec3(1,0,0))),z=cross(x,y);
+ float c=cos(n.w),s=sin(n.w);vec3 X=x*c+z*s,Z=z*c-x*s;
+ vec3 w=a.xyz+(X*p.x+y*p.y+Z*p.z)*sc;
+ if(gone>.995||(tun>.5&&m.w>1.5))w=vec3(0,-900,0);
+ gl_Position=proj(w);
+ float wave=exp(-pow((front-d)*.8,2.))*(1.-tun);
+ vec3 dimc=mix(k.rgb,vec3(.16,.07,.26),veil)*vec3(.20,.22,.32)+vec3(.004,.010,.026);
+ float lit=.55+.45*dot(normalize(vec3(.3,.8,-.5)),normalize(y+X*cos(m.z)*.5+Z*sin(m.z)*.5));
+ vec3 b=k.rgb;
+ if(m.w>1.5)b=vec3(.01,.05,.035);else if(m.w>.5)b=mix(k.rgb*.5,vec3(1.5,.75,.22),smoothstep(.7,.95,m.y));
+ col=mix(dimc,b*lit*mix(.28,1.12,m.y),ig)+k.rgb*wave*.75+vec3(1,.7,.4)*wave*.12;
+ float dist=length(w-C);col*=mix(exp(-max(dist-12.,0.)*.035*(1.-abs(F.y))),1.,tun);
+ col*=1.-.86*hush;col+=k.rgb*dawn*.16*ig;col*=fade*mix(1.,smoothstep(-6.2,-1.,w.y)*.8,tun);}`,
+`in vec3 col;in vec2 uv;flat in float kd;out vec4 o;
+void main(){float rim=kd<.5?smoothstep(.62,1.,abs(uv.x)):0.;o=vec4(col*(1.+rim*1.3),1);}`);
+
+// the big bloom
+const pHero=prog(`layout(location=0)in vec2 m;layout(location=1)in vec4 q;layout(location=2)in vec2 w;
+out vec3 N,V;out vec2 uv;out float sd,tier;
+void main(){vec4 k=q;k.z+=sin(T*.8+q.x*3.)*.02;float op=clamp(open_*1.25-w.y*.25,0.,1.);
+ vec3 p=petal(m,k,w.x,1.05,op),a=petal(m+vec2(.02,0),k,w.x,1.05,op),b=petal(m+vec2(0,.02),k,w.x,1.05,op);
+ N=normalize(cross(b-p,a-p)+vec3(1e-6));uv=m;sd=w.y;tier=1.-clamp((q.y-1.6)/3.6,0.,1.);p.y+=.35;V=C-p;
+ if(mir<0.){p.y=-p.y;p.x+=sin(p.y*3.+T*1.6)*.06;}
+ gl_Position=proj(p);}`,
+`in vec3 N,V;in vec2 uv;in float sd,tier;uniform vec3 c1,c2,c3;out vec4 o;
+void main(){float n=ns(vec2(uv.x*9.+sd*40.,uv.y*22.));if(n>seen*1.3-.05)discard;
+ vec3 v=normalize(V),nn=normalize(N);float f=abs(dot(nn,v));
+ float streak=ns(vec2(uv.x*14.+sd*70.,uv.y*2.5));
+ float vein=pow(abs(sin(uv.x*11.+uv.y*1.5)),14.);
+ vec3 c=mix(c1*.75,c2*1.0,clamp(pow(uv.y,1.3)*.75+streak*.25*uv.y+tier*.45,0.,1.))*(.14+.8*f*f)*(.5+.9*h1(floor(sd*97.)))*(.75+tier*.9);c+=c2*vein*.10*(1.-uv.y);
+ c+=c2*.35*pow(1.-f,2.)*uv.y;
+ float rim=smoothstep(.91,.99,abs(uv.x))*(.35+.65*uv.y),mid=1.-smoothstep(.0,.03,abs(uv.x));
+ c+=mix(c2,c3,.45)*(rim*1.6+mid*.18*(1.-uv.y));
+ c+=c2*smoothstep(.2,.0,uv.y)*.5;
+ float edge=smoothstep(.0,.12,seen*1.3-.05-n);c+=c3*(1.-edge)*1.6*step(seen,.999);
+ o=vec4(c*fade*(mir<0.?.24*smoothstep(0.,.6,seen):1.),1);}`);
+
+// stamens: ribbons that always face the camera, with a wide golden tip
+const pSt=prog(`layout(location=0)in vec2 m;layout(location=1)in vec4 q;out float v;uniform vec3 c3,c4;out vec3 col;
+void main(){v=m.y<.6?m.y/.6*.93:.93+(m.y-.6)/.4*.07;float g=smoothstep(q.w*.35,q.w*.35+.6,open_),t=v*g;
+ float r=1.0+q.z*(t*t*.75+.25*t)*q.y,y=q.y*(t-.18*t*t*q.z)+.3;float a=q.x+sin(T*.7+q.w*20.)*.03*t+t*.12;
+ vec3 p=vec3(cos(a)*r,y,sin(a)*r),p2=vec3(cos(a+.01)*(r+.03*q.z),y+.05,sin(a+.01)*(r+.03*q.z));
+ if(mir<0.){p.y=-p.y;p2.y=-p2.y;p.x+=sin(p.y*3.+T*1.6)*.06;}
+ vec4 A=proj(p),B=proj(p2);vec2 d=normalize((B.xy/B.w-A.xy/A.w)/P+1e-5);float tip=0.;
+ float w=v<.93?.02:.02+.085*g*sqrt(max(0.,1.-pow((v-.965)/.035,2.)));
+ A.xy+=vec2(-d.y,d.x)*P*m.x*w;gl_Position=g<.02?vec4(0,0,-9,1):A;
+ col=mix(mix(c3*.25,c3*1.1,v),c4*1.7,step(.93,v))*fade*seen*(mir<0.?.25:1.);}`,
+`in vec3 col;in float v;out vec4 o;void main(){o=vec4(col,1);}`);
+
+// particles: field position -> petal position
+const pPt=prog(`layout(location=0)in vec3 a;layout(location=1)in vec3 k;layout(location=2)in vec4 q;layout(location=3)in vec4 e;
+uniform vec3 c2,c3;uniform float px,H;out vec3 col;
+void main(){float s=e.w,d=length(a.xz);
+ float t0=d*.011+s*.08,t=clamp((burst-t0)/(.62-.1*s),0.,1.),m=t*t*t*(t*(6.*t-15.)+10.);
+ vec3 b=petal(e.xy,q,e.z,1.05,open_*1.25-.12);b.y+=.35;
+ float ra=length(a.xz),rb=length(b.xz),fa=atan(a.z,a.x),fb=atan(b.z,b.x);
+ float dt=mod(fb-fa+3.1416,6.2832)-3.1416+6.2832;
+ float r=mix(ra,rb,m)*(1.-.25*sin(3.1416*m)),f=fa+dt*m;
+ vec3 p=vec3(cos(f)*r,mix(a.y,b.y,m)+sin(3.1416*m)*(1.5+4.*h1(s*91.)),sin(f)*r);
+ float air=sin(3.1416*m);p+=vec3(sin(s*300.+T),cos(s*200.+T*.8),sin(s*500.-T))*air*.55;
+ if(mir<0.){p.y=-p.y;p.x+=sin(p.y*3.+T*1.6)*.06;}
+ gl_Position=proj(p);float sz=(.028+.05*pow(h1(s*37.),6.))*(1.+air);
+ float on=smoothstep(0.,.03,burst-t0)*(1.-smoothstep(.55,1.,seen));
+ float real=sz*P.y*H/max(gl_Position.w,.1);gl_PointSize=clamp(real,1.,26.*px);
+ if(on<.01)gl_Position=vec4(0,0,-9,1);
+ col=mix(k*1.3,mix(c2,c3,h1(s*77.)),m)*(.75+1.1*h1(s*53.+floor(T*5.+s*9.)))*on*fade*min(real,1.)*(mir<0.?.25:1.);}`,
+`in vec3 col;out vec4 o;void main(){vec2 p=gl_PointCoord*2.-1.;float d=dot(p,p);if(d>1.)discard;o=vec4(col*(1.-d)*1.2,1);}`);
+
+// drifting pollen + the seed light at the centre
+const pMo=prog(`layout(location=0)in vec4 a;uniform vec3 c4;uniform float px,H,seed,sep;out vec3 col;
+void main(){bool sd=a.w>1.5;vec3 p=a.xyz;if(sd){float q=a.w>2.5?3.1416:0.,g=T*.5+sep*.7+q;p.x+=cos(g)*sep;p.z+=sin(g)*sep;p.y+=sin(T*.9+q)*.18;}if(!sd){p.y=mod(p.y+T*.18*(.5+a.w),8.);p.x+=sin(T*.4+a.w*40.);p.z+=cos(T*.3+a.w*60.);}
+ gl_Position=proj(p);float real=(sd?2.3:.05)*P.y*H/max(gl_Position.w,.1);gl_PointSize=clamp(real,sd?4.*px:1.,sd?170.*px:12.*px);
+ col=sd?(a.w>2.5?vec3(1.,.62,.25):vec3(1.,.32,.62))*1.9*seed*fade:c4*(.4+.6*sin(T*2.+a.w*90.))*(1.-abs(F.y))*fade*smoothstep(1.,3.,gl_Position.w);}`,
+`in vec3 col;out vec4 o;void main(){float d=length(gl_PointCoord*2.-1.);if(d>1.)discard;o=vec4(col*pow(1.-d,3.),1);}`);
+
+const TRI=`out vec2 t;void main(){t=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(t*2.-1.,.9999,1);}`;
+const pSky=prog(TRI,`in vec2 t;uniform vec3 g,c2;out vec4 o;
+vec3 sky(vec3 d){float y=max(d.y,0.);vec3 c=mix(g*.30+vec3(.01,.02,.035),vec3(.004,.007,.018),smoothstep(0.,.55,y));
+ float a=atan(d.z,d.x);
+ float band=ns(vec2(a*3.+T*.05,y*3.))*ns(vec2(a*22.+T*.2,y*1.5));c+=c2*band*smoothstep(.12,.28,y)*smoothstep(.75,.3,y)*.16;
+ vec2 q=vec2(a*70.,asin(clamp(d.y,-1.,1.))*70.);vec2 i=floor(q);float h=h2(i);vec2 f=fract(q)-.5-(vec2(h2(i+3.),h2(i+7.))-.5)*.6;
+ f.x*=max(cos(asin(clamp(d.y,-1.,1.))),.05);
+ c+=step(.93,h)*exp(-dot(f,f)*90.)*(.5+.5*sin(T*2.+h*900.))*smoothstep(.0,.2,y)*smoothstep(.98,.8,y);
+ c*=1.-.6*hush;vec3 dw=mix(vec3(1.,.50,.30),vec3(.62,.20,.42),smoothstep(0.,.22,y));dw=mix(dw,vec3(.16,.09,.34),smoothstep(.15,.65,y));c=mix(c,dw*.8+c*.3,dawn);float hill=.05+.05*ns(vec2(a*4.+2.,1.))+.022*ns(vec2(a*15.,4.));c=mix(vec3(.004,.007,.013)+g*.035+vec3(.10,.03,.08)*dawn,c,smoothstep(hill-.002,hill+.002,d.y));return c;}
+void main(){vec2 s=t*2.-1.;s.y-=sh;vec3 d=normalize(F+R*s.x/P.x+U*s.y/P.y);
+ vec3 c;if(d.y>0.)c=sky(d);else{vec3 r=vec3(d.x,-d.y,d.z);r.x+=sin(d.z/(.04-d.y)*6.+T)*.012;c=sky(normalize(r))*.45*smoothstep(-.9,-.05,d.y);}
+ o=vec4(c,1);}`);
+const pDown=prog(TRI,`in vec2 t;uniform sampler2D x;uniform vec2 s;uniform float first;out vec4 o;
+void main(){vec3 c=texture(x,t).rgb*4.;for(int i=0;i<4;i++)c+=texture(x,t+s*(vec2(i&1,i>>1)*2.-1.)).rgb;c/=8.;
+ if(first>.5){c=min(c,vec3(6));float l=max(c.r,max(c.g,c.b));c*=smoothstep(.35,1.3,l);}o=vec4(c,1);}`);
+const pUp=prog(TRI,`in vec2 t;uniform sampler2D x;uniform vec2 s;out vec4 o;
+void main(){vec3 c=vec3(0);for(int i=-1;i<2;i++)for(int j=-1;j<2;j++)c+=texture(x,t+s*vec2(i,j)).rgb*float((2-abs(i))*(2-abs(j)));o=vec4(c/16.,1);}`);
+const pOut=prog(TRI,`in vec2 t;uniform sampler2D x,b;out vec4 o;
+void main(){vec3 c=texture(x,t).rgb+texture(b,t).rgb*.34;c=1.-exp(-c*1.35);c=pow(c,vec3(.80));
+ vec2 v=t-.5;c*=1.-dot(v,v)*.75;c+=(h2(t*991.+fract(T))-.5)*.018;o=vec4(c,1);}`);
+
+/* ---------- geometry ---------- */
+const buf=(d,t=gl.ARRAY_BUFFER)=>{const b=gl.createBuffer();gl.bindBuffer(t,b);gl.bufferData(t,d,gl.STATIC_DRAW);return b};
+const vao=(list)=>{const v=gl.createVertexArray();gl.bindVertexArray(v);
+ for(const [b,parts,div] of list){gl.bindBuffer(gl.ARRAY_BUFFER,b);const st=parts.reduce((s,p)=>s+p[1],0)*4;let o=0;
+  for(const [loc,n] of parts){gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,n,gl.FLOAT,false,st,o);gl.vertexAttribDivisor(loc,div);o+=n*4}}
+ return v};
+let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647};
+const strip=(out,seg,cols,extra)=>{for(let i=0;i<seg;i++)for(let j=0;j<cols;j++){
+ const u0=j/cols*2-1,u1=(j+1)/cols*2-1,v0=i/seg,v1=(i+1)/seg;
+ for(const [u,v] of [[u0,v0],[u1,v0],[u1,v1],[u0,v0],[u1,v1],[u0,v1]])out.push(u,v,...extra)}};
+const fm=[];for(let i=0;i<7;i++)strip(fm,small?4:5,1,[i/7*6.2832,0]);for(let i=0;i<4;i++)strip(fm,3,1,[i/4*6.2832+.4,1]);strip(fm,1,1,[0,2]);
+const fmB=buf(new Float32Array(fm)),fmN=fm.length/4;
+const pm=[];strip(pm,18,6,[]);const pmB=buf(new Float32Array(pm)),pmN=pm.length/2;
+const sm=[];strip(sm,30,1,[]);const smB=buf(new Float32Array(sm)),smN=sm.length/2;
+// hero petals: [angle,length,elevation,curl, width,seed]
+const hero=[];for(const [n,L,e,c,w] of [[20,5.2,.42,1.05,.62],[17,4.3,.85,1.25,.55],[14,3.1,1.2,1.2,.42],[11,1.9,1.42,.8,.28]])
+ for(let i=0;i<n;i++)hero.push((i+rnd()*.5)/n*6.2832,L*(.88+rnd()*.24),e+rnd()*.14,c*(.85+rnd()*.3),w*(.85+rnd()*.3),rnd());
+const vHero=vao([[pmB,[[0,2]],0],[buf(new Float32Array(hero)),[[1,4],[2,2]],1]]);
+const sta=[];for(let i=0;i<64;i++)sta.push(i/64*6.2832+rnd()*.06,4.6+rnd()*1.8,.12+rnd()*.5,rnd());
+const vSt=vao([[smB,[[0,2]],0],[buf(new Float32Array(sta)),[[1,4]],1]]);
+const mo=[0,1.1,0,2,0,1.1,0,3];for(let i=0;i<260;i++){const r=3+rnd()*18,a=rnd()*6.28;mo.push(Math.cos(a)*r,rnd()*8,Math.sin(a)*r,rnd())}
+const vMo=vao([[buf(new Float32Array(mo)),[[0,4]],0]]);
+
+/* The drawing that gets planted. Swap this for any picture, logo or word. */
+const css=c=>'rgb('+c.map(v=>Math.round(v*255)).join()+')';
+function picture(){const c=document.createElement('canvas');c.width=c.height=512;const x=c.getContext('2d',{willReadFrequently:true});
+ const h=new Path2D('M256,470 C150,392 22,300 22,176 C22,92 84,44 148,44 C200,44 238,74 256,112 C274,74 312,44 364,44 C428,44 490,92 490,176 C490,300 362,392 256,470Z');
+ const g=x.createRadialGradient(256,215,30,256,235,270);g.addColorStop(0,css(pal.b));g.addColorStop(.55,css(pal.a));g.addColorStop(1,css(pal.e));x.fillStyle=g;x.fill(h);
+ x.fillStyle=css(pal.s);x.textAlign='center';x.textBaseline='middle';x.font='800 158px "Baloo 2",system-ui,sans-serif';
+ const w=x.measureText('Ash').width;x.save();x.translate(256,226);x.scale(Math.min(350/w,1.5),Math.min(350/w,1.5));x.lineWidth=5;x.strokeStyle=css(pal.s);x.strokeText('Ash',0,0);x.fillText('Ash',0,0);x.restore();
+ return x.getImageData(0,0,512,512).data}
+
+let vField,nField,vPt,nPt=38883,old=[];
+function plant(){old.forEach(o=>gl.deleteBuffer(o));seed=11;const im=picture(),f=[],bright=[],st=small?.385:.36;
+ for(let z=-20,row=0;z<20;z+=st*.87,row++)for(let x=-20+(row%2)*st/2;x<20;x+=st){
+  const X=x+(rnd()-.5)*st*.6,Z=z+(rnd()-.5)*st*.6,r=Math.hypot(X,Z);if(r>19.5)continue;
+  const i=(Math.floor(262+Z*20)*512+Math.floor(256+X*20))*4,on=Math.abs(X)<12.7&&im[i+3]>128;
+  if(!on&&rnd()<.72)continue;
+  let c=on?[im[i],im[i+1],im[i+2]].map(v=>Math.pow(v/255,1.6)):pal.g.map(v=>v*(.22+rnd()*.3));
+  const h=on?.75+rnd()*.35:.35+rnd()*.3,s=(on?.33:.40)*(.85+rnd()*.4);
+  f.push(X,h,Z,s,(rnd()-.5)*.5,1,(rnd()-.5)*.5,rnd()*6.28,...c,on?1:0);if(on)bright.push([X,h,Z,...c])}
+ for(let i=0;i<620;i++){const y=.6-rnd()*6.2,a=rnd()*6.283,R=1.12+Math.max(0,.6-y)*.13;
+  const c=(rnd()<.14?pal.s:rnd()<.5?pal.a:pal.g).map(v=>v*.95);f.push(Math.cos(a)*R,y,Math.sin(a)*R,.2+rnd()*.2,-Math.cos(a),.25,-Math.sin(a),rnd()*6,...c,2)}
+ nField=f.length/12;const b1=buf(new Float32Array(f));vField=vao([[fmB,[[0,4]],0],[b1,[[1,4],[2,4],[3,4]],1]]);
+ const p=new Float32Array(nPt*14),H=hero.length/6;
+ for(let i=0;i<nPt;i++){const b=bright[Math.floor(rnd()*bright.length)],h=Math.floor(rnd()*H)*6,a=rnd()*6.28,r=rnd()*.35;
+  p.set([b[0]+Math.cos(a)*r,b[1]+rnd()*.25,b[2]+Math.sin(a)*r,b[3],b[4],b[5],hero[h],hero[h+1],hero[h+2],hero[h+3],rnd()*2-1,Math.sqrt(rnd())*.98+.01,hero[h+4],rnd()],i*14)}
+ const b2=buf(p);vPt=vao([[b2,[[0,3],[1,3],[2,4],[3,4]],0]]);old=[b1,b2]}
+plant();
+
+/* ---------- camera path: keyframes, smooth and seamless at the ends ---------- */
+const PI=Math.PI,K=[ // t, log distance, elevation, spin, target height
+ [0,Math.log(34),PI/2,0,0],[.15,Math.log(10),.36,2.0,.9],[.24,Math.log(7.5),.17,3.1,1.1],[.33,Math.log(13),.34,4.2,.8],
+ [.46,Math.log(33),PI/2,2*PI,0],[.54,Math.log(34),PI/2,2*PI,0],[.67,Math.log(19),.42,2.9*PI,2.2],[.79,Math.log(13),.26,3.5*PI,2.2],
+ [.875,Math.log(15),PI/2,3.85*PI,1.6],[1,Math.log(34/S),PI/2,4*PI,-D]];
+const SL=K.map((k,i)=>k.map((_,c)=>{if(!c)return 0;if(i===0||i===K.length-1)return c===1?-7:c===3?6:0;
+ const a=(K[i][c]-K[i-1][c])/(K[i][0]-K[i-1][0]),b=(K[i+1][c]-K[i][c])/(K[i+1][0]-K[i][0]);return a*b<=0?0:2*a*b/(a+b)}));
+function cam(t){let i=0;while(i<K.length-2&&t>K[i+1][0])i++;const h=K[i+1][0]-K[i][0],x=(t-K[i][0])/h,x2=x*x,x3=x2*x;
+ return[1,2,3,4].map(c=>(2*x3-3*x2+1)*K[i][c]+(x3-2*x2+x)*h*SL[i][c]+(3*x2-2*x3)*K[i+1][c]+(x3-x2)*h*SL[i+1][c])}
+const sm01=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)},lin=(a,b,x)=>Math.min(1,Math.max(0,(x-a)/(b-a)));
+
+/* ---------- render targets ---------- */
+let hf=gl.getExtension('EXT_color_buffer_float')||gl.getExtension('EXT_color_buffer_half_float'),IF=hf?gl.RGBA16F:gl.RGBA8,TY=hf?gl.HALF_FLOAT:gl.UNSIGNED_BYTE;
+let W=0,Hh=0,q=Math.min(devicePixelRatio||1,small?1.75:1.5),ms,mc,md,full,mips=[];
+const tex=(w,h)=>{const t=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,IF,w,h,0,gl.RGBA,TY,null);
+ for(const [a,b] of [[gl.TEXTURE_MIN_FILTER,gl.LINEAR],[gl.TEXTURE_MAG_FILTER,gl.LINEAR],[gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE],[gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE]])gl.texParameteri(gl.TEXTURE_2D,a,b);
+ const f=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,f);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,t,0);return{t,f,w,h}};
+function size(){const w=Math.max(2,Math.round(cv.clientWidth*q)),h=Math.max(2,Math.round(cv.clientHeight*q));if(w===W&&h===Hh)return;
+ for(const m of [full,...mips])if(m){gl.deleteTexture(m.t);gl.deleteFramebuffer(m.f)}
+ if(ms){gl.deleteFramebuffer(ms);gl.deleteRenderbuffer(mc);gl.deleteRenderbuffer(md)}
+ W=cv.width=w;Hh=cv.height=h;full=tex(w,h);mips=[];for(let i=1;i<7;i++)mips.push(tex(Math.max(2,w>>i),Math.max(2,h>>i)));
+ const n=Math.min(4,...(gl.getInternalformatParameter(gl.RENDERBUFFER,IF,gl.SAMPLES)||[0]).slice(0,1));
+ ms=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,ms);
+ mc=gl.createRenderbuffer();gl.bindRenderbuffer(gl.RENDERBUFFER,mc);gl.renderbufferStorageMultisample(gl.RENDERBUFFER,n,IF,w,h);gl.framebufferRenderbuffer(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.RENDERBUFFER,mc);
+ md=gl.createRenderbuffer();gl.bindRenderbuffer(gl.RENDERBUFFER,md);gl.renderbufferStorageMultisample(gl.RENDERBUFFER,n,gl.DEPTH_COMPONENT24,w,h);gl.framebufferRenderbuffer(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.RENDERBUFFER,md);
+ if(gl.checkFramebufferStatus(gl.FRAMEBUFFER)!==gl.FRAMEBUFFER_COMPLETE&&IF!==gl.RGBA8){IF=gl.RGBA8;TY=gl.UNSIGNED_BYTE;W=0;size()}}
+const empty=gl.createVertexArray();
+
+/* ---------- drawing one world at loop position t from a camera ---------- */
+let view={},clock=0;
+const use=(p,o)=>{gl.useProgram(p.p);for(const k in o){const u=p.u[k];if(u===undefined)continue;const v=o[k];
+ if(typeof v==='number')gl.uniform1f(u,v);else if(v.length===2)gl.uniform2fv(u,v);else gl.uniform3fv(u,v)}};
+function world(t,C,fade,next){
+ const u={...view,C,T:clock,fade,mir:1,px:q,H:Hh*.5,front:sm01(.11,.40,t)*27-1.5,burst:lin(.525,.70,t)*1.0,
+  seen:sm01(.655,.715,t),open_:.35+.65*sm01(.66,.80,t),seed:Math.max(1-sm01(.15,.24,t),quiet),sep:next?.42:.42+(1-sm01(0,.115,t))*7,hush:next?0:quiet,dawn:next?dawn:0,veil:next?0:1,g:pal.g,c1:pal.h1,c2:pal.h2,c3:pal.rim,c4:pal.st};
+ const low=1-sm01(.80,.86,t);
+ gl.enable(gl.DEPTH_TEST);gl.disable(gl.BLEND);gl.depthMask(true);
+ const tunnel=sm01(.845,.875,t);
+ if(t<.68||tunnel>0){use(pField,{...u,seen:tunnel});gl.bindVertexArray(vField);gl.drawArraysInstanced(gl.TRIANGLES,0,fmN,nField)}
+ const add=()=>{gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);gl.depthMask(false)};
+ if(u.seen>0){for(const m of low>0?[-1,1]:[1]){const h={...u,mir:m,fade:m<0?fade*low:fade};
+   use(pHero,h);gl.bindVertexArray(vHero);gl.drawArraysInstanced(gl.TRIANGLES,0,pmN,hero.length/6);
+   use(pSt,h);gl.bindVertexArray(vSt);gl.drawArraysInstanced(gl.TRIANGLES,0,smN,sta.length/4)}}
+ add();
+ if(u.burst>0&&u.seen<1){gl.bindVertexArray(vPt);for(const m of [-1,1]){use(pPt,{...u,mir:m,fade:m<0?fade*sm01(.60,.66,t):fade});gl.drawArrays(gl.POINTS,0,nPt)}}
+ use(pMo,u);gl.bindVertexArray(vMo);gl.drawArrays(gl.POINTS,0,mo.length/4);
+ gl.depthMask(true);gl.disable(gl.BLEND)}
+
+let quiet=0,dawn=0,px_=0,py_=0;
+function draw(all){size();const next=all>=1,t=next?all-1:all;dawn=next?sm01(.03,.17,t):0;
+ let [lr,el,az,ty]=cam(t);const r=Math.exp(lr);const flat=Math.min(1,(PI/2-el)*2);
+ az+=px_*.10;el=Math.min(PI/2,el+py_*.05);
+ const ce=Math.cos(el),se=Math.sin(el),ca=Math.sin(az),sa=Math.cos(az);
+ const out=[ce*ca,se,ce*sa],C=[out[0]*r,out[1]*r+ty,out[2]*r],F=out.map(v=>-v),R=[sa,0,-ca],U=[-se*ca,ce,-se*sa];
+ const as=W/Hh,th=.47*Math.max(1,.78/as),sh=.16; // aim slightly low so the caption has room
+ for(let i=0;i<3;i++)C[i]-=0;
+ view={R,U,F,P:[1/(th*as),1/th],sh:as<1?.17:.06};
+ gl.bindFramebuffer(gl.FRAMEBUFFER,ms);gl.viewport(0,0,W,Hh);gl.depthMask(true);gl.clearColor(0,0,0,1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ gl.disable(gl.DEPTH_TEST);gl.disable(gl.BLEND);gl.bindVertexArray(empty);use(pSky,{...view,C,T:clock,hush:next?0:quiet,dawn,g:pal.g,c2:pal.h2});gl.drawArrays(gl.TRIANGLES,0,3);
+ if(t>.86){const c=[C[0]*S,(C[1]+D)*S,C[2]*S];world(0,c,sm01(420,90,c[1]),true);gl.clear(gl.DEPTH_BUFFER_BIT)} // the next, smaller world
+ world(t,C,1-sm01(.985,1,t),next);
+ // resolve, glow, output
+ gl.disable(gl.DEPTH_TEST);gl.bindFramebuffer(gl.READ_FRAMEBUFFER,ms);gl.bindFramebuffer(gl.DRAW_FRAMEBUFFER,full.f);gl.blitFramebuffer(0,0,W,Hh,0,0,W,Hh,gl.COLOR_BUFFER_BIT,gl.NEAREST);
+ gl.bindVertexArray(empty);gl.activeTexture(gl.TEXTURE0);
+ let src=full;mips.forEach((m,i)=>{gl.bindFramebuffer(gl.FRAMEBUFFER,m.f);gl.viewport(0,0,m.w,m.h);gl.bindTexture(gl.TEXTURE_2D,src.t);use(pDown,{s:[.5/m.w,.5/m.h],first:i?0:1});gl.drawArrays(gl.TRIANGLES,0,3);src=m});
+ gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);
+ for(let i=mips.length-1;i>0;i--){const m=mips[i-1];gl.bindFramebuffer(gl.FRAMEBUFFER,m.f);gl.viewport(0,0,m.w,m.h);gl.bindTexture(gl.TEXTURE_2D,mips[i].t);use(pUp,{s:[1/mips[i].w,1/mips[i].h]});gl.drawArrays(gl.TRIANGLES,0,3)}
+ gl.disable(gl.BLEND);gl.bindFramebuffer(gl.FRAMEBUFFER,null);gl.viewport(0,0,W,Hh);use(pOut,{T:clock});
+ gl.uniform1i(pOut.u.x,0);gl.uniform1i(pOut.u.b,1);gl.bindTexture(gl.TEXTURE_2D,full.t);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,mips[0].t);gl.drawArrays(gl.TRIANGLES,0,3);gl.activeTexture(gl.TEXTURE0)}
+
+
+/* ---------- scroll drives time ---------- */
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches,secs=[...document.querySelectorAll('[data-t]')].map(e=>({e,t:+e.dataset.t,q:!!e.dataset.q}));
+let stops=[],cur=null,qc=0,last=0,frames=0,sum=0,lost=false;
+function measure(){stops=secs.map((s,i)=>({y:stopY(s.e,i),t:s.t,q:s.q?1:0}))}
+function where(){const y=scrollY;let i=0;while(i<stops.length-2&&y>stops[i+1].y)i++;const a=stops[i],b=stops[i+1],k=Math.min(1,Math.max(0,(y-a.y)/Math.max(1,b.y-a.y))),e=k*k*(3-2*k)*.6+k*.4;return[a.t+(b.t-a.t)*e,a.q+(b.q-a.q)*sm01(.25,.85,a.q?k*1.0:k)]}
+measure();addEventListener('resize',measure);new ResizeObserver(measure).observe(document.body);
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){px_=e.clientX/innerWidth-.5;py_=e.clientY/innerHeight-.5}});
+cv.addEventListener('webglcontextlost',e=>{e.preventDefault();lost=true;cv.style.display='none';document.body.classList.add('flat')});
+function tick(n){if(lost)return;const raw=(n-last)/1000,dt=Math.min(.05,raw);last=n;const [t,qq]=where();
+ if(cur===null||still||Math.abs(t-cur)>.35){cur=t;qc=qq}else{const k=1-Math.exp(-dt*5);cur+=(t-cur)*k;qc+=(qq-qc)*k}
+ if(!still)clock+=dt;quiet=qc;
+ if(raw<.5){sum+=raw;if(++frames===40){if(sum/40>.027&&q>.7)q=Math.max(.7,q*.82);frames=sum=0}}
+ draw(cur);requestAnimationFrame(tick)}
+window.__shot=()=>{lost=true;measure();const [t,qq]=where();quiet=qq;clock=4;draw(t);return t};
+document.fonts?.load('800 158px "Baloo 2"','Ash').then(()=>plant()).catch(()=>{});
+if(!location.hash.includes('test'))requestAnimationFrame(n=>{last=n;tick(n)});
+}
+</script></body></html>
